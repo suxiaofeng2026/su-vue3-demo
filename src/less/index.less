@@ -1,0 +1,26 @@
+
+#nav{color: var(--el-color-primary);}
+.mainLess( @color1: #fff, @color2: #ff682e) {
+
+       ul>{
+     &>li{
+       text-align: left;
+     color: @color1;
+     background-color:@color2;
+     
+   }
+  }
+.h1{
+  color:red
+}
+}
+
+.default{
+  .mainLess()
+}
+.theme1{
+  .mainLess( @color1: rgb(250, 234, 4), @color2: red) 
+}
+.theme2{
+  .mainLess( @color1: #fff, @color2: #06f) 
+}

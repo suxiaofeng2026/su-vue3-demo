@@ -1,0 +1,27 @@
+#nav {
+  color: var(--el-color-primary);
+}
+.default ul > li {
+  text-align: left;
+  color: #fff;
+  background-color: #ff682e;
+}
+.default .h1 {
+  color: red;
+}
+.theme1 ul > li {
+  text-align: left;
+  color: #faea04;
+  background-color: red;
+}
+.theme1 .h1 {
+  color: red;
+}
+.theme2 ul > li {
+  text-align: left;
+  color: #fff;
+  background-color: #06f;
+}
+.theme2 .h1 {
+  color: red;
+}

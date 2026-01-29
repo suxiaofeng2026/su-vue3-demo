@@ -1,0 +1,110 @@
+@import "./common.less";
+@boderColor:#d9d9d9;
+.chatContainer{
+  position: fixed;
+  top:3%;
+  width: 94%;
+  left:3%;
+  height: 94%;
+  // background-color: red;
+  .roundedCorners(5px);
+  overflow: hidden;
+  border: 1px solid @boderColor;
+}
+.toolContainer{
+  width: 50px;
+  height: 100%;
+  background-color: #6677fb;
+  float: left;
+}
+.memberListContainer{
+  width: 280px;
+  min-height: 100%;
+  background-color: #ececec;
+  float: left;
+  border-right: 1px solid @boderColor;
+  &>div{
+    padding: 10px;
+    position: relative;
+    &>span{
+      position: absolute;
+      right: 10px;
+      top:10px;
+      font-size: 18px;
+      color: #666;
+      cursor: pointer;
+    }
+    &>div{
+      position: relative;
+      &>img{
+        width: 40px;
+        height: 40px;
+        .roundedCorners(20px);
+        position: absolute;
+        left: 0;
+        top:0;
+      }
+      &>div{
+        margin-left: 50px;
+        &>h1{
+          margin: 0px;
+          font-size: 14px;
+          line-height: 1.6;
+        }
+        &>h2{
+          margin: 0px;
+          font-size: 12px;
+          line-height: 1.6;
+          color: #666;
+        }
+      }
+    }
+  }
+  &>span{
+    display: block;
+    margin-left: 10px;
+    margin-right:10px;
+  }
+  &>ul{
+    display: block;
+    margin: 0;
+    padding: 0;
+    margin-top:10px;
+    &>li:hover{
+      background-color: #cbced0;
+      cursor: pointer;
+    }
+    &>li{     
+           list-style: none; 
+            height: 64px;
+          &>div{
+        
+          position: relative;
+          padding-top: 10px;
+         padding-left:10px;
+          &>img{
+            width: 40px;
+            height: 40px;
+            .roundedCorners(20px);
+            position: absolute;
+            left: 10px;
+            top:10px;
+          }
+          &>div{
+            margin-left: 50px;
+            &>h1{
+              margin: 0px;
+              font-size: 12px;
+              line-height: 1.8;
+            }
+            &>h2{
+              margin: 0px;
+              font-size: 12px;
+              line-height: 1.6;
+              color: #666;
+            }
+          }
+        }
+    }
+  }
+}
